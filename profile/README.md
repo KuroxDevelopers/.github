@@ -1,6 +1,6 @@
 <div align="center">
 
-# Liyaraa Official
+# Kurox Developers
 
 **Modern Automation, Tools & Web Platforms**
 
@@ -13,7 +13,7 @@
 
 ## About
 
-**Liyaraa Official** focuses on building fast, reliable, and easy-to-manage automation platforms with modern web dashboards.
+**Kurox Developers** focuses on building fast, reliable, and easy-to-manage automation platforms with modern web dashboards.
 
 ## Projects
 
